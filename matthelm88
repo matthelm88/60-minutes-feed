@@ -1,0 +1,6 @@
+git init
+git add build_60_minutes_feed.py requirements.txt 60-minutes.atom .gitignore
+git commit -m "Initial feed"
+git branch -M main
+git remote add origin https://github.com/matthelm88/60-minutes-feed.git
+git push -u origin main
